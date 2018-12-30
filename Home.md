@@ -10,8 +10,8 @@ If you want to contribute, you'll also find instructions here.
 
 Use the links below to access the different parts of the wiki:
 
-* [Building your own Bot]()
-    * [Core Changes]()
+* [Building your own Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Building-your-own-Bot)
+    * [Core Changes](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes)
     * [Different Websites]()
     * [Custom Features]()
 * [Running your Bot]()
