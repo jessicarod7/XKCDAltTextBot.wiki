@@ -15,6 +15,8 @@ There are a number of references within the source code that are specific to XKC
 
 You can also make custom changes to the logs on lines 176, 180, 184, 192, and 229. You can modify the standard prefix and suffix of the Tweets on line 196.
 
+Finally, you can rename the file itself (```xkcd_alt.py```) to make it more applicable to your bot. If you choose too do this, you must open the file ```Procfile``` and change ```worker: python xkcd_alt.py``` to ```worker: python BOT_PROGRAM.py```.
+
 ## Next Steps
 
 Your bot is now ready to run! In the next section, you'll learn how to launch your bot on a platform.
