@@ -15,7 +15,7 @@ Use the links below to access the different parts of the wiki:
     * [Different Websites](https://github.com/cam-rod/XKCDAltTextBot/wiki/Different-Websites)
     * [Custom Features](https://github.com/cam-rod/XKCDAltTextBot/wiki/Custom-Features)
 * [Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot)
-    * [Local Hosting on a PC](https://github.com/cam-rod/XKCDAltTextBot/wiki/Local-Hosting-on-a-PC) ***Currently unavailable***
+    * [Local Hosting on a PC](https://github.com/cam-rod/XKCDAltTextBot/wiki/Local-Hosting-on-a-PC)
     * [Cloud Hosting on Heroku](https://github.com/cam-rod/XKCDAltTextBot/wiki/Cloud-Hosting-on-Heroku) ***Currently unavailable***
 * [Updating your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Updating-your-Bot) ***Currently unavailable***
 * [Contributing to XKCDAltTextBot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Contributing-to-XKCDAltTextBot) ***Currently unavailable***
