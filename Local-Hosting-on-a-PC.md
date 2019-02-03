@@ -24,8 +24,8 @@ Ensure that you have [added the environmental variables](https://github.com/cam-
 
 After ensuring you are connected to the internet, open the folder with the bot program and run ```python BOT_PROGRAM.py```, where ```BOT_PROGRAM``` is the name of your Python file. That's it!
 
-## Updates
+## Contributing
 
-Your bot is now fully operational. However, future updates may introduce bug fixes and new features. Jump to the next section to learn how to install them.
+Your bot is now fully operational. If you'd like to contribute to the project, check out the next page.
 
-[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot) **//** [Updating your Bot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Updating-your-Bot)
+[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot) **//** [Forking and Contributing to XKCDAltTextBot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Forking-and-Contributing-to-XKCDAltTextBot)
