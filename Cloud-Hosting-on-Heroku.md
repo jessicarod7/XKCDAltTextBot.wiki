@@ -31,8 +31,8 @@ Heroku by itself does not offer any error alerts or log management, besides [som
 
 The standard pattern for error messages from the bot is ```Entering log protection mode.```
 
-## Updates
+## Contributing
 
-Your bot is now fully operational. However, future updates may introduce bug fixes and new features. Jump to the next section to learn how to install them.
+Your bot is now fully operational. If you'd like to contribute to the project, check out the next page.
 
-[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot) **//** [Updating your Bot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Updating-your-Bot)
+[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot) **//** [Forking and Contributing to XKCDAltTextBot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Forking-and-Contributing-to-XKCDAltTextBot)
