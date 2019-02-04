@@ -33,3 +33,5 @@ If you want to contribute to the project, open a pull request with your branch. 
 * [ ] The crash function pings a website over a time interval less than 30 minutes, to keep the app from being disabled due to inactivity.
 
 Make sure your bot handles everything as above, to reduce efforts needed to integrate updates in pull requests.
+
+[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot)
