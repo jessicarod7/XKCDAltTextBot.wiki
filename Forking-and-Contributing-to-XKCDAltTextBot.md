@@ -17,8 +17,19 @@ If you want to contribute to the project, open a pull request with your branch. 
   * [ ] If one Tweet is necessary, the bot posts one Tweet as a reply to the target account.
   * [ ] If multiple Tweets are necessary, the bot posts multiple Tweets as replies to each other and the target account.
 
-**HTML/Twitter API Error Handling:**
+**OAuth/HTML/Twitter API Error Handling** (*This is basic error handling, feel free to expand on these appropriately.*)**:**
+
+* [ ] A failed Twitter search or Tweet posting (HTTP status codes 420, 429 or higher) should be followed by a 5 minute wait, up to 5 attempts, and then initializing the app crash sequence.
+  * [ ] Any other error in the Twitter class (ex. other HTTP status codes except 200, no Tweets found by search) should initialize the app crash sequence.
+  * Additional guidance can be found in the [Twitter API documentation](https://developer.twitter.com/en/docs).
+* [ ] If OAuth keys are not retrieved from environmental variables, it should initialize the app crash sequence.
+* [ ] When retrieving the HTML of a website and the HTTP status code is not 200, the app should make a total of 6 attempts with 10 second delays, followed by 4 attempts with 60 second delays, followed by starting the app crash sequence.
 
 **Bot Crash Handling:**
 
-Make sure your bot handles everything as above, to reduce efforts needed to integrate updates.
+* [ ] Immediately return ```'crash'``` (with the quotation marks) from the failed function (as defined in the previous section).
+* [ ] After each function is called, the main process should check if the returned value is ```'crash'```. If so, call teh ```crash()``` function.
+* [ ] The crash function **must** include the following before entering the log protection mode: ```print('Entering log protection mode.')```
+* [ ] The crash function pings a website over a time interval less than 30 minutes, to keep the app from being disabled due to inactivity.
+
+Make sure your bot handles everything as above, to reduce efforts needed to integrate updates in pull requests.
