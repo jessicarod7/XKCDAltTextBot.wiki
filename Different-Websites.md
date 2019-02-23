@@ -24,7 +24,7 @@ html = BeautifulSoup(html_raw.text, 'html.parser')
 html.find_all('img', title=True)
 ```
 
-This command will output a list of photos with title text. Once you find the image you would like to use, note its location within the list. Then, open up the source code for the bot, and with ```X``` as the position, make the following change on **line 190**:
+This command will output a list of photos with title text. Once you find the image you would like to use, note its location within the list. Then, open up the source code for the bot, and with ```X``` as **one less than that position**, make the following change on **line 190**:
 
 ```python
 comic = html.find_all('img', title=True)
