@@ -34,11 +34,11 @@ In order to make the program work for your account, you will need to make the fo
 **These are the changes to be made:**
 
 * [ ] **Your Twitter account:** ```MYHANDLE```
-  * [ ] *Line 25:* ```alt_payload = {'q': 'from:MYHANDLE', 'result_type': 'recent', 'count': '10'}
+  * [ ] *Line 25:* ```alt_payload = {'q': 'from:MYHANDLE', 'result_type': 'recent', 'count': '10'}```
 * [ ] **Your Twitter developer app:** ```MYAPPNAME```
   * [ ] *Line 63* ```if re.search(r'MYAPPNAME', str(alt['statuses'][i]['source'])) is None:```
 * [ ] **Target Twitter account:** ```TARGETTWITTER```
-  * [ ] *Line 26:* comic_payload = {'q': 'from:TARGETTWITTER', 'result_type': 'recent', 'count': '1'}
+  * [ ] *Line 26:* ```comic_payload = {'q': 'from:TARGETTWITTER', 'result_type': 'recent', 'count': '1'}```
 * [ ] **Environmental variable names:** ```APIKEY```, ```APISECRET```, ```ACCESSTOKEN```, ```ACCESSSECRET``` (in the order designated earlier)
   * [ ] *Lines 152-155:*
 ```python
