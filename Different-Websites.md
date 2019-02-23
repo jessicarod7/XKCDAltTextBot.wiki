@@ -36,7 +36,7 @@ and on **line 195**:
 title = comic[X]['title']
 ```
 
-The bot will now use the title text from this photo. For more information, view the [BeautifulSoup documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all)
+The bot will now use the title text from this photo. For more information, view the [BeautifulSoup documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all).
 
 ## Next Steps
 
