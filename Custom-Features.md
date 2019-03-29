@@ -13,7 +13,10 @@ There are a number of references within the source code that are specific to XKC
 **Your account short reference** | ```alt``` | ```bot```
 **Your account handle** | ```XKCDAltTextBot``` | ```botacc```
 
-You can also make custom changes to the logs on lines 176, 180, 184, 192, and 229. You can modify the standard prefix and suffix of the Tweets on line 196.
+You can also make custom changes to the logs on lines 193, 197, 201, 209, and 246. You can modify the standard prefix and suffix of the Tweets on line 196.
+
+You can increase the time limit for the oldest age of a Tweet that the bot will reply to on line 98: ```if time.time() - tweet_time > INTEGER_HERE: # Cancel Tweet attempt```
+
 
 Finally, you can rename the file itself (```xkcd_alt.py```) to make it more applicable to your bot. If you choose too do this, you must open the file ```Procfile``` and change ```worker: python xkcd_alt.py``` to ```worker: python BOT_PROGRAM.py```.
 
