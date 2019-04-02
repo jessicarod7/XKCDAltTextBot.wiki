@@ -26,7 +26,7 @@ It's not recommended to save your API keys and access tokens directly into your 
 
 ## Modifying the program
 
-In order to make the program work for your account, you will need to make the following changes. The indicated lines are accurate as of [release 1.4.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/1.4.0). The following is the format of how to make changes:
+In order to make the program work for your account, you will need to make the following changes. The indicated lines are accurate as of [version 1.7.2](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/1.7.2). The following is the format of how to make changes:
 
 * [ ] **The element to change**: ```CHANGE``` (how it will be displayed in code examples)
   * [ ] *Line number:* ```code CHANGE code code```
@@ -34,13 +34,11 @@ In order to make the program work for your account, you will need to make the fo
 **These are the changes to be made:**
 
 * [ ] **Your Twitter account:** ```MYHANDLE```
-  * [ ] *Line 25:* ```alt_payload = {'q': 'from:MYHANDLE', 'result_type': 'recent', 'count': '10'}```
+  * [ ] *Line 28:* ```alt_payload = {'q': 'from:MYHANDLE', 'result_type': 'recent', 'count': '10'}```
 * [ ] **Your Twitter developer app:** ```MYAPPNAME```
-  * [ ] *Line 63* ```if re.search(r'MYAPPNAME', str(alt['statuses'][i]['source'])) is None:```
-* [ ] **Target Twitter account:** ```TARGETTWITTER```
-  * [ ] *Line 26:* ```comic_payload = {'q': 'from:TARGETTWITTER', 'result_type': 'recent', 'count': '1'}```
+  * [ ] *Line 29:* ```comic_payload = {'q': 'from:TARGETTWITTER', 'result_type': 'recent', 'count': '1'}```
 * [ ] **Environmental variable names:** ```APIKEY```, ```APISECRET```, ```ACCESSTOKEN```, ```ACCESSSECRET``` (in the order designated earlier)
-  * [ ] *Lines 152-155:*
+  * [ ] *Lines 166-169:*
 ```python
 key = [os.environ.get('APIKEY', None),
        os.environ.get('APISECRETKEY', None),
