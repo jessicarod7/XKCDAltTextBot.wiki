@@ -2,7 +2,7 @@ Once you have the main changes prepared, there are still a few changes that need
 
 ## Setting up for a different Twitter account
 
-The XKCDAltTextBot account searches for the most recent Tweet, and then grabs the **first** link in the Tweet body and uses that to access the website. If the account you are following sends the link to the website *that you need* after 1 or more other links, make the following change on **line 233**:
+The XKCDAltTextBot account searches for the most recent Tweet, and then grabs the **first** link in the Tweet body and uses that to access the website. If the account you are following sends the link to the website *that you need* after 1 or more other links, make the following change on **line 247**:
 
 ```python
 [body, num_tweets] = retrieve_text(original_tweet['entities']['urls'][X]['expanded_url'])
