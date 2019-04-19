@@ -2,7 +2,7 @@ Once you have the main changes prepared, there are still a few changes that need
 
 ## Setting up for a different Twitter account
 
-The XKCDAltTextBot account searches for the most recent Tweet, and then grabs the **first** link in the Tweet body and uses that to access the website. If the account you are following sends the link to the website *that you need* after 1 or more other links, make the following change on **line 227**:
+The XKCDAltTextBot account searches for the most recent Tweet, and then grabs the **first** link in the Tweet body and uses that to access the website. If the account you are following sends the link to the website *that you need* after 1 or more other links, make the following change on **line 228**:
 
 ```python
 [body, num_tweets] = retrieve_text(original_tweet['entities']['urls'][X]['expanded_url'])
@@ -24,13 +24,13 @@ html = BeautifulSoup(html_raw.text, 'html.parser')
 html.find_all('img', title=True)
 ```
 
-This command will output a list of photos with title text. Once you find the image you would like to use, note its location within the list. Then, open up the source code for the bot, and with ```X``` as **one less than that position**, make the following change on **line 184**:
+This command will output a list of photos with title text. Once you find the image you would like to use, note its location within the list. Then, open up the source code for the bot, and with ```X``` as **one less than that position**, make the following change on **line 185**:
 
 ```python
 comic = html.find_all('img', title=True)
 ```
 
-and on **line 189**:
+and on **line 190**:
 
 ```python
 title = comic[X]['title']
