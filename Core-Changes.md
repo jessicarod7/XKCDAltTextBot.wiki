@@ -26,7 +26,7 @@ It's not recommended to save your API keys and access tokens directly into your 
 
 ## Modifying the program
 
-In order to make the program work for your account, you will need to make the following changes. The indicated lines are accurate as of [version 1.8.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/1.8.0). The following is the format of how to make changes:
+In order to make the program work for your account, you will need to make the following changes. The indicated lines are accurate as of [version 1.8.1](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/1.8.1). The following is the format of how to make changes:
 
 * [ ] **The element to change**: ```CHANGE``` (how it will be displayed in code examples)
   * [ ] *Line number:* ```code CHANGE code code```
@@ -38,7 +38,7 @@ In order to make the program work for your account, you will need to make the fo
 * [ ] **Your Twitter developer app:** ```MYAPPNAME```
   * [ ] *Line 26:* ```comic_payload = {'q': 'from:TARGETTWITTER', 'result_type': 'recent', 'count': '1'}```
 * [ ] **Environmental variable names:** ```APIKEY```, ```APISECRET```, ```ACCESSTOKEN```, ```ACCESSSECRET``` (in the order designated earlier)
-  * [ ] *Lines 146-149:*
+  * [ ] *Lines 147-150:*
 ```python
 key = [os.environ.get('APIKEY', None),
        os.environ.get('APISECRETKEY', None),
