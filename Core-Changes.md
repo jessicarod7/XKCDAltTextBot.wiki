@@ -1,3 +1,7 @@
+***[This page is maintained for legacy support, and only applies for programs on version 1.x.x. For the latest instructions, return to the homepage.](https://github.com/cam-rod/XKCDAltTextBot/wiki)***
+
+***
+
 This page will give you the main changes required to run the bot.
 
 ## Preparing your Dev Area
