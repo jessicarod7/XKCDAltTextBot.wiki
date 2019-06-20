@@ -1,3 +1,9 @@
+***UNDER CONSTRUCTION***
+
+This wiki is currently under construction, in preparation of version 2.0.0. As a result, pages will change and no longer reflect current versions. To see the wiki as it appeared for 1.x.x versions, click on *## revisions* and refer to the last version on or before 2019-06-19 EDT.
+
+***
+
 # Welcome
 
 This is the wiki for the XKCDAltTextBot. It will help you get started with your own bot, providing instructions and tips on how to edit the code to your own needs. It also includes steps on how to run your bot locally or on a third-party server, like Heroku.
