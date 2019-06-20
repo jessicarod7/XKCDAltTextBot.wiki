@@ -45,4 +45,4 @@ If you ever need to shut down the bot, you can do this in the Heroku web interfa
 
 Your bot is now fully operational. If you'd like to contribute to the project, check out the next page.
 
-[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot) **//** [Forking and Contributing to XKCDAltTextBot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Forking-and-Contributing-to-XKCDAltTextBot)
+[← Running Your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-Your-Bot) **//** [Forking and Contributing to XKCDAltTextBot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Forking-and-Contributing-to-XKCDAltTextBot)
