@@ -1,7 +1,5 @@
 If you would like to make your own version of the [@XKCDAltTextBot](https://twitter.com/XKCDAltTextBot) Twitter account, there are a few changes that will need to be made to get it setup for your usage. Follow the steps below to get started.
 
-***
-
 ## Preparing your Development Environment
 
 *The following instructions are intended for development on Windows.*
