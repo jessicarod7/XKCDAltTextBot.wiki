@@ -1,3 +1,7 @@
+***[This page is maintained for legacy support, and only applies for programs on version 1.x.x. For the latest instructions, return to the homepage.](https://github.com/cam-rod/XKCDAltTextBot/wiki)***
+
+***
+
 The following changes are not necessary to make, but can help you customize the bot to your preferences.
 
 ## Making the source code and Tweets your own
