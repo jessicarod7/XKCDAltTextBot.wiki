@@ -26,7 +26,7 @@ It's not recommended to save your API keys and access tokens directly into your 
 
 ## Modifying the program
 
-In order to make the program work for your account, you will need to make the following changes. The indicated lines are accurate as of [version 1.8.2](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/1.8.2). The following is the format of how to make changes:
+In order to make the program work for your account, you will need to make the following changes. The indicated lines are accurate as of [version 1.9.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/1.9.0). The following is the format of how to make changes:
 
 * [ ] **The element to change**: ```CHANGE``` (how it will be displayed in code examples)
   * [ ] *Line number:* ```code CHANGE code code```
