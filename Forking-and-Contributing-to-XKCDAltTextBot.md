@@ -34,4 +34,4 @@ If you want to contribute to the project, open a pull request with your branch. 
 
 Make sure your bot handles everything as above, to reduce efforts needed to integrate updates in pull requests.
 
-[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot)
+[← Running Your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-Your-Bot)
