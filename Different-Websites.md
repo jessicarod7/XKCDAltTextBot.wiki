@@ -1,3 +1,7 @@
+***[This page is maintained for legacy support, and only applies for programs on version 1.x.x. For the latest instructions, return to the homepage.](https://github.com/cam-rod/XKCDAltTextBot/wiki)***
+
+***
+
 Once you have the main changes prepared, there are still a few changes that need to be made in order to get the bot working with another Twitter account and website. For optimal performance, **this bot works best on another bot that only posts automatically, that links to a website with a consistent layout of photos**.
 
 ## Setting up for a different Twitter account
