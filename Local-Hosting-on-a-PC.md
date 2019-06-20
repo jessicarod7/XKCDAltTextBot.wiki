@@ -28,4 +28,4 @@ After ensuring you are connected to the internet, open the folder with the bot p
 
 Your bot is now fully operational. If you'd like to contribute to the project, check out the next page.
 
-[← Running your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-your-Bot) **//** [Forking and Contributing to XKCDAltTextBot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Forking-and-Contributing-to-XKCDAltTextBot)
+[← Running Your Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Running-Your-Bot) **//** [Forking and Contributing to XKCDAltTextBot →](https://github.com/cam-rod/XKCDAltTextBot/wiki/Forking-and-Contributing-to-XKCDAltTextBot)
