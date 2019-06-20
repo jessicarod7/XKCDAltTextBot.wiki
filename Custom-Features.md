@@ -13,7 +13,7 @@ There are a number of references within the source code that are specific to XKC
 **Your account short reference** | ```alt``` | ```bot```
 **Your account handle** | ```XKCDAltTextBot``` | ```botacc```
 
-You can also make custom changes to the logs on lines 171, 175, 179, 187, and 224. You can modify the standard prefix and suffix of the Tweets on line 177.
+You can also make custom changes to the logs on lines 171, 175, 179, 187, 227, and 233. You can modify the standard prefix and suffix of the Tweets on line 177.
 
 Finally, you can rename the file itself (```xkcd_alt.py```) to make it more applicable to your bot. If you choose too do this, you must open the file ```Procfile``` and change ```worker: python xkcd_alt.py``` to ```worker: python BOT_PROGRAM.py```.
 
