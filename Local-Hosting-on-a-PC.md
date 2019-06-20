@@ -1,7 +1,7 @@
 The following instructions are designed for Windows, and as a result commands may vary slightly. If you need to host on another platform, make changes as necessary.
 
 ## Necessary Tools
-As previously described in [Core Changes](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes), you will need access to the following tools and locations:
+As previously described in [Building Your Own Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Building-Your-Own-Bot), you will need access to the following tools and locations:
 
 *  [At least Python 3.7](https://www.python.org/)
 * [Git](https://git-scm.com/)
