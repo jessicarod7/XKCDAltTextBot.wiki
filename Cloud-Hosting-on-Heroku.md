@@ -6,7 +6,7 @@ Sign into your [Heroku account](https://id.heroku.com/login), and [create a new 
 
 ---
 
-**The below steps are for programs running 1.x.x. If you are using a version 2.0.0 or higher, skip this section.**
+**The below steps are for programs running 1.x.x. If you are using [version 2.0.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/2.0.0) or higher, skip this section.**
 
 Once your app is created, you will need to configure your environmental/config variables. To do so, follow these steps:
 
