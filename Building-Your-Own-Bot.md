@@ -58,6 +58,7 @@ Create a copy of [config.yaml.example](config.yaml.example) and rename it to ```
 - ```Tweet URL location```: One less than the location of the URL (that your bot grabs the image from) within the Tweet. For example, @XKCDAltTextBot this is ```0```.
 - ```Target image location on site```: One less than the location of the image with title text you are trying to access. For example, @XKCDAltTextBot uses ```0```.
 - ```Your account handle```: The username of the account associated with the bot. **Do not include the** ***@*** **symbol.** For example, @XKCDAltTextBot uses ```XKCDAltTextBot```.
+-  ```Heroku bot name```: If you are using Heroku to host your bot, enter the name of the Heroku app here. This will be used to load environment variables.
 
 Save the file and ensure the name is ```config.yaml```.
 
