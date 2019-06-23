@@ -16,7 +16,7 @@ If you're new to Git, you should read the [Git Pro book](https://git-scm.com/boo
 
 ## Getting ready on Twitter
 
-You will need to prepare a Twitter account for this bot by becoming a developer. Once your [create your account](https://twitter.com), go to [dev.twitter.com](https://developer.twitter.com/) and apply for a developer account by following the instructions. *You do not need to fill in the following fields for this Twitter app: Callback URLs, Terms of Service URL, Privacy Policy URL.* Take note of the handle of your Twitter account, the name of your developer app, and the account you would like to target; all of these are necessary to direct the bot
+You will need to prepare a Twitter account for this bot by becoming a developer. Once your [create your account](https://twitter.com), go to [dev.twitter.com](https://developer.twitter.com/) and apply for a developer account by following the instructions. *You do not need to fill in the following fields for this Twitter app: Callback URLs, Terms of Service URL, Privacy Policy URL.* Take note of the handle of your Twitter account, the name of your developer app, and the account you would like to target; all of these are required to run the bot.
 
 Once your account is setup, navigate to [the Apps page](https://developer.twitter.com/en/apps) and open ```Details```. Under the Permissions tab, click ```Edit``` and change *Access permission* to **Read and write** and save. Finally, switch to the Keys and Tokens tab, and ```Regenerate/Generate``` your *Consumer API keys* and *Access token & access token secret*. Take note of all 4 keys and tokens, you will need these to communicate with the Twitter API.
 
@@ -64,7 +64,7 @@ Save the file and ensure the name is ```config.yaml```.
 
 ## *(Optional)* Changing the file name
 
-If you want, you can also change the name of the bot's Python file itself (```xkcd_alt.py``` by default) to make it more applicable to your bot. If you choose too do this, you must open the [Procfile](Procfile) and change ```worker: python xkcd_alt.py``` to ```worker: python BOT_PROGRAM_NEW_NAME.py```.
+If you want, you can also change the name of the bot's Python file itself (```xkcd_alt.py``` by default) to make it more applicable to your bot. If you choose to do this, you must open the [Procfile](Procfile) and change ```worker: python xkcd_alt.py``` to ```worker: python BOT_PROGRAM_NEW_NAME.py```.
 
 ## Next Steps
 
