@@ -22,7 +22,7 @@ Once your app is created, you will need to configure your environment/config var
 
 **Instructions for all users continue here.**
 
-Next, install and sign into the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
+Then, install and sign into the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli). Add Heroku's remote git server to your repository by opening the command line in the folder containing your bot, and running ```heroku git:remote -a yourappname```, where ```yourappname``` is the name of the app you chose on Heroku.
 
 ---
 
@@ -42,12 +42,10 @@ That's all. Just watch the program load in all of your environment variables, an
 
 ## Deploying your Bot to Heroku
 
-Firstly, you need to add Heroku's remote git server. Open the command line in the folder containing your bot, and run ```heroku git:remote -a yourappname```, where ```yourappname``` is the name of the app you chose on Heroku.
-
-Next, you'll push your bot to Heroku. After committing any changes, run ```git push heroku master```. A series of messages will detail the upload and preparation of the app. A few special cases:
+Now, you'll push your bot to Heroku. After committing any changes, run ```git push heroku master```. A series of messages will detail the upload and preparation of the app. A few special cases:
 
 - If you need to push a different branch, use the command git push heroku mybranch:master```, where ```mybranch``` is the name of the branch you are pushing.
-- If Heroku will not accept the version you are pushing (for example, an older version or due to a conflict), you can force Heroku to use it by running ```git push heroku master --force```, replacing ```master``` as necessary.
+- If Heroku will not accept the version you are pushing (for example, an older version or due to a conflict), you can force Heroku to use it by running ```git push heroku master --force```, replacing ```master``` as necessary. Be careful with this command, it *will* overwrite everything.
 
 Finally, initiate the bot by running ```heroku ps:scale worker=1```. Now your Twitter bot is active!
 
