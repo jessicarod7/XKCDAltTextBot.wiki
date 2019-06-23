@@ -7,7 +7,7 @@ As previously described in [Building Your Own Bot](https://github.com/cam-rod/XK
 * [Git](https://git-scm.com/)
 * [Pipenv](https://pipenv.readthedocs.io/en/latest/) (optional, but recommended)
 * Access and permission to run files and programs from the command line (If you are an administrator account, no need to check)
-* Access to account environmental variables
+* *[For users of version 1.x.x]* Access to account environmental variables
 
 If you've been following the guide already, there is nothing you need to install, so you can skip the next section.
 
