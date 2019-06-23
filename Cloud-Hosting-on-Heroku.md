@@ -26,7 +26,7 @@ Next, install and sign into the [Heroku CLI](https://devcenter.heroku.com/articl
 
 ---
 
-*** The following instructions are for uses on versions [version 2.0.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/2.0.0) or higher. Users of version 1.x.x should skip to the next section.
+**The following instructions are for uses on versions [version 2.0.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/2.0.0) or higher. Users of version 1.x.x should skip to the next section.**
 
 Since your ```config.yaml``` file is not included in your repository (due to its inclusion in the ```.gitignore``` file), it will not be uploaded to Heroku with your program, and cannot be called by Heroku to access the Twitter API. The recommended method for Heroku is to use [environment variables](https://devcenter.heroku.com/articles/config-vars), but manually adding these values is a tedious process. To solve this, the XKCDAltTextBot repository includes a smaller Python file that uses the command line/terminal to load your config file values into Heroku's environment variables.
 
