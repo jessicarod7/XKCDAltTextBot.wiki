@@ -2,7 +2,7 @@ If you would like to make your own version of the [@XKCDAltTextBot](https://twit
 
 ## Preparing your Development Environment
 
-*The following instructions are intended for development on Windows.*
+*The following instructions are based on using Windows. Modify the steps as necessary for your operating system.*
 
 You will need to install [Python](https://www.python.org/), [Git](https://git-scm.com/), and [Pipenv](https://pipenv.readthedocs.io/en/latest/) to modify, maintain, and run your bot. You will need access to the command line (initial setup only), a reliable Internet connection, and the ability to run Python files; however you do not require full-system access.
 
