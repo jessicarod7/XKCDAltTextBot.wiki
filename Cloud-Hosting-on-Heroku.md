@@ -8,13 +8,13 @@ Sign into your [Heroku account](https://id.heroku.com/login), and [create a new 
 
 **The below steps are for programs running 1.x.x. If you are using [version 2.0.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/2.0.0) or higher, skip this section.**
 
-Once your app is created, you will need to configure your environmental/config variables. To do so, follow these steps:
+Once your app is created, you will need to configure your environment/config variables. To do so, follow these steps:
 
-1. Using [this section](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes#saving-your-keys-and-tokens), open up and view your environmental variables.
+1. Using [this section](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes#saving-your-keys-and-tokens), open up and view your environment variables.
 2. Open the Settings tab of your app.
 3. Click _Reveal config vars_.
-4. In the text box titled ```KEY```, enter the  title of your environmental/config variable, such as ```APIKEY```.
-5. In the text box titled ```VALUE```, enter the value of your environmental/config variable. (This step is necessary as Heroku can't read it off your computer.)
+4. In the text box titled ```KEY```, enter the  title of your environment/config variable, such as ```APIKEY```.
+5. In the text box titled ```VALUE```, enter the value of your environment/config variable. (This step is necessary as Heroku can't read it off your computer.)
 6. Click _Add_.
 7. Repeat steps 4-6 for each variable.
 
@@ -23,6 +23,22 @@ Once your app is created, you will need to configure your environmental/config v
 **Instructions for all users continue here.**
 
 Next, install and sign into the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
+
+---
+
+*** The following instructions are for uses on versions [version 2.0.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/2.0.0) or higher. Users of version 1.x.x should skip to the next section.
+
+Since your ```config.yaml``` file is not included in your repository (due to its inclusion in the ```.gitignore``` file), it will not be uploaded to Heroku with your program, and cannot be called by Heroku to access the Twitter API. The recommended method for Heroku is to use [environment variables](https://devcenter.heroku.com/articles/config-vars), but manually adding these values is a tedious process. To solve this, the XKCDAltTextBot repository includes a smaller Python file that uses the command line/terminal to load your config file values into Heroku's environment variables.
+
+To load the config file, run the following command inside the Twitter bot's folder:
+
+```terminal
+python setup_heroku.py
+```
+
+That's all. Just watch the program load in all of your environment variables, and once it finishes continue with setup below.
+
+---
 
 ## Deploying your Bot to Heroku
 
