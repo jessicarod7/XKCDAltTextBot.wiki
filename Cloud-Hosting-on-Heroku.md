@@ -11,7 +11,7 @@ Sign into your [Heroku account](https://id.heroku.com/login), and [create a new 
 Once your app is created, you will need to configure your environment/config variables. To do so, follow these steps:
 
 1. Using [this section](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes#saving-your-keys-and-tokens), open up and view your environment variables.
-2. Open the Settings tab of your app.
+2. In a browser, pen the Settings tab of your Heroku app.
 3. Click _Reveal config vars_.
 4. In the text box titled ```KEY```, enter the  title of your environment/config variable, such as ```APIKEY```.
 5. In the text box titled ```VALUE```, enter the value of your environment/config variable. (This step is necessary as Heroku can't read it off your computer.)
