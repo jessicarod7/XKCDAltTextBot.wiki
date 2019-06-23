@@ -44,7 +44,7 @@ That's all. Just watch the program load in all of your environment variables, an
 
 Now, you'll push your bot to Heroku. After committing any changes, run ```git push heroku master```. A series of messages will detail the upload and preparation of the app. A few special cases:
 
-- If you need to push a different branch, use the command git push heroku mybranch:master```, where ```mybranch``` is the name of the branch you are pushing.
+- If you need to push a different branch, use the command ```git push heroku mybranch:master```, where ```mybranch``` is the name of the branch you are pushing.
 - If Heroku will not accept the version you are pushing (for example, an older version or due to a conflict), you can force Heroku to use it by running ```git push heroku master --force```, replacing ```master``` as necessary. Be careful with this command, it *will* overwrite everything.
 
 Finally, initiate the bot by running ```heroku ps:scale worker=1```. Now your Twitter bot is active!
