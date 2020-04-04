@@ -18,7 +18,7 @@ This bot relies on the [Requests](http://www.python-requests.org/en/latest/), [R
 * **If you installed Pipenv**, navigate to the folder containing the bot program, and run the command ```pipenv install.```
 * **If you did not install Pipenv**, navigate to the folder containing the bot program, and execute the command ```pip install -r requirements.txt```.
 
-Ensure that you have [added the environmental variables](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes#saving-your-keys-and-tokens).
+*For users on version 1.x.x, ensure that you have [added the environmental variables](https://github.com/cam-rod/XKCDAltTextBot/wiki/Core-Changes#saving-your-keys-and-tokens).*
 
 ## Launching the bot
 
