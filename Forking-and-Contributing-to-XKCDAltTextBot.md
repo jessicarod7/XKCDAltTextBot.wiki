@@ -6,7 +6,7 @@ Feel free to fork this project and modify it for your own Twitter bot. This soft
 
 ## Contributing
 
-If you want to contribute to the project, open a pull request with your branch. (For reference, [this is the pull request template.](https://github.com/cam-rod/XKCDAltTextBot/blob/master/PULL_REQUEST_TEMPLATE.md)) If your changes modify the core function of the bot, you will need to ensure that it continues to work as expected. Working as expected is defined by the following requirements:
+If you want to contribute to the project, open a pull request with your branch. (For reference, [this is the pull request template.](https://github.com/cam-rod/XKCDAltTextBot/blob/master/PULL_REQUEST_TEMPLATE.md)) If your changes modify the core function of the bot, you will need to ensure that it continues to work as expected. Below is a suggested (but not mandatory) list of function:
 
 **Regular operation:**
 * [ ] The bot successfully retrieves API keys from environmental variables and constructs the OAuth header necessary for Twitter API requests.
