@@ -42,7 +42,7 @@ html.find_all('img', title=True)
 
 This command will output a list of photos with title text. Once you find the image you would like to use (checking the site yourself to verify), note **one less** than its location within the list. For example, if you need the *first* photo, note the number **0**.
 
-## Creating a configuration file *(New for 2.0.0)*
+## Creating a configuration file
 
 Create a copy of [config.yaml.example](config.yaml.example) and rename it to ```config.yaml```. It is important that you use the name ```config.yaml```, otherwise the program will not work and your secret keys and tokens may be exposed. Then, substitute in all of the previous mentioned numbers, accounts, keys and tokens as follows:
 
