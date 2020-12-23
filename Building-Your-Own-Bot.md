@@ -62,6 +62,10 @@ Create a copy of [config.yaml.example](config.yaml.example) and rename it to ```
 
 Save the file and ensure the name is ```config.yaml```.
 
+## Creating a header
+
+As of [version 3.2.0](https://github.com/cam-rod/XKCDAltTextBot/releases/tag/3.2.0), a new block for headers is included in the ```retrieve_text``` function, near the end. This block of code can be directly modified within the ```xkcd_alt.py``` file to act as you wish. **Be sure to alter this section as needed before running the bot.** ***The default is specific to XKCDAltTextBot.***
+
 ## *(Optional)* Changing the file name
 
 If you want, you can also change the name of the bot's Python file itself (```xkcd_alt.py``` by default) to make it more applicable to your bot. If you choose to do this, you must open the [Procfile](Procfile) and change ```worker: python xkcd_alt.py``` to ```worker: python BOT_PROGRAM_NEW_NAME.py```.
