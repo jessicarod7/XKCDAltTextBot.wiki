@@ -3,7 +3,7 @@ The following instructions are designed for Windows, and as a result commands ma
 ## Necessary Tools
 As previously described in [Building Your Own Bot](https://github.com/cam-rod/XKCDAltTextBot/wiki/Building-Your-Own-Bot), you will need access to the following tools and locations:
 
-* [At least Python 3.7 (Python 3.8 required for Pipenv)](https://www.python.org/)
+* [At least Python 3.7 (Python 3.9 required for Pipenv)](https://www.python.org/)
 * [Git](https://git-scm.com/)
 * [Pipenv](https://pipenv.readthedocs.io/en/latest/) (optional, but recommended)
 * Access and permission to run files and programs from the command line (Such as an administrator account)
